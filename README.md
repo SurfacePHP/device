@@ -5,6 +5,10 @@
 <p align="center"><strong>Read the platform and CPU architecture without collecting device identifiers.</strong></p>
 
 <p align="center">
+  <a href="https://packagist.org/packages/surfacephp/device"><img alt="Packagist downloads" src="https://img.shields.io/packagist/dt/surfacephp/device?style=flat-square&amp;logo=packagist"></a>
+</p>
+
+<p align="center">
   <a href="#installation">Installation</a> ·
   <a href="#usage">Usage</a> ·
   <a href="src/Device.php">PHP API</a> ·
